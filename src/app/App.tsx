@@ -26,7 +26,7 @@ import videoPortfolio from "../assets/portfolio_audiovisuales.mp4";
 import videoAurora from "../assets/video_Aurora.mp4";
 
 //@ts-ignore
-import videoBiblioteca from "../assets/Video_biblioteca.mp4";
+import videoRaunet from "../assets/raunet_argentina.mp4";
 
 //@ts-ignore
 import demoCartelera from "../assets/demo_cartelera.mp4";
@@ -160,21 +160,8 @@ const projects: Project[] = [
     video: demoCartelera,
   },
   {
-    id: "libroteca",
-    number: "02",
-    year: "2026",
-    tags: ["React", "React Router", "Tailwind CSS", "Open Library API"],
-    badge: "Proyecto propio · Diseño y desarrollo",
-    title: "Libroteca — Descubrí, valorá y organizá tus lecturas",
-    description:
-      "Biblioteca personal para descubrir, valorar y organizar libros, construida sobre la API pública de Open Library. Incluye búsqueda por estado de ánimo, góndolas recomendadas, notas y citas por libro, seguimiento del progreso de lectura, listas compartibles, modo oscuro/claro automático y soporte PWA instalable. Todos los datos se guardan localmente en el navegador, sin backend.",
-    github: "https://github.com/Casasluis010/Libroteca.git",
-    demo: "https://libroteca-theta.vercel.app/",
-    video: videoBiblioteca,
-  },
-  {
     id: "aurora",
-    number: "03",
+    number: "02",
     year: "2026",
     tags: ["React", "Framer Motion", "Context API", "Local Storage"],
     badge: "Proyecto propio · Diseño y desarrollo",
@@ -187,7 +174,7 @@ const projects: Project[] = [
   },
   {
     id: "portfolio-audiovisual",
-    number: "04",
+    number: "03",
     year: "2026",
     tags: ["TypeScript", "Tailwind CSS", "Framer Motion", "Vite"],
     badge: "Trabajo freelance · Cliente real",
@@ -197,6 +184,19 @@ const projects: Project[] = [
     github: "https://github.com/Casasluis010/portfolio-christy",
     demo: "https://portfolio-christy-dun.vercel.app/",
     video: videoPortfolio,
+  },
+  {
+    id: "raunet-argentina",
+    number: "04",
+    year: "2026",
+    tags: ["React", "Vite", "Tailwind CSS", "Lucide React"],
+    badge: "Proyecto comunitario · Web SPA",
+    title: "Raunet Argentina",
+    description:
+      "Single Page Application responsiva para la comunidad oficial de Roundnet en Argentina. Incluye reglamento interactivo, ranking filtrable por categoría y ciudad, galerías de torneos y juntadas, cambio de idioma ES/EN, tema claro/oscuro persistente, favicon animado con canvas y accesos directos a correo (con copia al portapapeles), Gmail, WhatsApp e Instagram.",
+    github: "https://github.com/Casasluis010/raunet_argentina.git",
+    demo: "https://raunet-argentina-tau.vercel.app/",
+    video: videoRaunet,
   },
 ];
 
@@ -1089,7 +1089,6 @@ export default function App() {
             © 2026 LUIS CASAS — FRONTEND DEVELOPER
           </span>
           <span className="font-mono text-xs text-muted-foreground tracking-widest">
-            HECHO CON REACT, VITE Y TAILWIND CSS
           </span>
         </div>
       </footer>
